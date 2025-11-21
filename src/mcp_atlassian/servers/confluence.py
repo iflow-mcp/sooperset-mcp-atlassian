@@ -15,10 +15,7 @@ from mcp_atlassian.utils.decorators import (
 
 logger = logging.getLogger(__name__)
 
-confluence_mcp = FastMCP(
-    name="Confluence MCP Service",
-    description="Provides tools for interacting with Atlassian Confluence.",
-)
+confluence_mcp = FastMCP("Confluence MCP Service")
 
 
 @confluence_mcp.tool(tags={"confluence", "read"})
